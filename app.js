@@ -176,3 +176,23 @@
 // arr.unshift("start")
 // arr.push("end")
 // console.log(arr)
+
+//35
+// let langs=['HTML','CSS','JS']
+// console.log(langs.indexOf('CSS'))
+
+//36
+// let colors=['red','green','blue','yellow']
+// colors.reverse()
+// colors.shift()
+// console.log(colors)
+
+//37
+// let nums = [4, 8, 10, 6, 12]
+// let s = nums.reduce((a, b) => a + b) / nums.length
+// console.log(s)
+
+//39
+// let fruits=['apple','banana','orange']
+// let r = fruits.map(word => word.toUpperCase()).reverse()
+// console.log(r)
